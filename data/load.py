@@ -1,5 +1,7 @@
 import yfinance as yf
 import pandas as pd
+import os
+
 DEBUG = True
 
 def load_ticker_data(tickers: list, start_date: str, end_date: str) -> dict[str, pd.DataFrame]:
@@ -26,6 +28,3 @@ def load_ticker_data(tickers: list, start_date: str, end_date: str) -> dict[str,
         ticker_map[t] = df
     
     return ticker_map
-
-
-load_ticker_data(['QQQ', 'SPY', 'EFA', 'TLT', 'GLD', 'VNQ', 'VIXY'], start_date='2016-01-01', end_date='2026-01-01')
